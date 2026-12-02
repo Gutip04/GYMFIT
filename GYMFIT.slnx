@@ -1,6 +1,6 @@
 <Solution>
-  <Project Path="CapaDatos/CapaDatos.csproj" />
-  <Project Path="CapaEntidad/CapaEntidad.csproj" />
-  <Project Path="CapaNegocio/CapaNegocio.csproj" />
-  <Project Path="GYMFIT.csproj" />
+  <Project Path="CapaDatos/CapaDatos.csproj" Id="0d366861-7309-471e-8664-2741b0d6aa31" />
+  <Project Path="CapaEntidad/CapaEntidad.csproj" Id="6ae8f137-439d-493d-b8b7-929d42581f6c" />
+  <Project Path="CapaNegocio/CapaNegocio.csproj" Id="a67e4abc-f9da-4cd0-a0e7-b400def13f39" />
+  <Project Path="GYMFIT.csproj" Id="2d1c128a-1acd-4ac8-a25a-8cb98edd24de" />
 </Solution>
